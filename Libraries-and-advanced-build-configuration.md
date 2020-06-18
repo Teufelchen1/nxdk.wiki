@@ -25,4 +25,5 @@ Set `NXDK_NET = y` to enable support for [lwIP](https://github.com/lwip-tcpip/lw
 ### C++ STL
 By setting `NXDK_CXX = y` linking against [LLVM libcxx](http://libcxx.llvm.org) is enabled. This allows you to access the C++ standard template library as shown in [this sample](https://github.com/XboxDev/nxdk/tree/master/samples/hello%2B%2B).
 
-NXDK_SDL include SDL in the build
+### SDL2
+After setting `NXDK_SDL = y` you project gets linked against [SDL2](https://libsdl.org/index.php). The Simple DirectMedia Layer is a commonly used library to enable easy low-level to audio, video, controller and more. Its easy to use as shown in the [SDL sample](https://github.com/XboxDev/nxdk/tree/master/samples/sdl).
