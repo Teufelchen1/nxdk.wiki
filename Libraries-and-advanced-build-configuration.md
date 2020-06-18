@@ -61,7 +61,7 @@ For some of libraries included with nxdk, linking must be enabled explicitly. Th
 By setting `NXDK_CXX = y` linking against [LLVM libcxx](http://libcxx.llvm.org) is enabled. This allows you to access the C++ standard template library as shown in [this sample](https://github.com/XboxDev/nxdk/tree/master/samples/hello%2B%2B).
 
 ### Networking
-Set `NXDK_NET = y` to enable support for [lwIP](https://github.com/lwip-tcpip/lwip). lwIP is a small independent implementation of the TCP/IP protocol suite. It allows you easily access the network via regular sockets - exactly the same way you would do so on a regular PC. It also features IPv6 support.
+Set `NXDK_NET = y` to enable support for [lwIP](https://github.com/lwip-tcpip/lwip). lwIP is a small independent implementation of the TCP/IP protocol suite that also supports BSD sockets as shown in [this sample]. FIXME
 
 ### SDL2
 After setting `NXDK_SDL = y` you project gets linked against [SDL2](https://libsdl.org/index.php). The Simple DirectMedia Layer is a commonly used library to enable easy low-level to audio, video, controller and more. Its easy to use as shown in the [SDL sample](https://github.com/XboxDev/nxdk/tree/master/samples/sdl).
