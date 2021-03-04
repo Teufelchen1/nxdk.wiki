@@ -39,7 +39,7 @@ It should have been defined in your environment. See the <"getting started" shou
 * `CFLAGS`
 * `CXXFLAGS`
 * `LDFLAGS`
-* `DEBUG`
+* `DEBUG` if set, enables the build to include debug symbols
 
 ### XBE generation
 
@@ -49,7 +49,9 @@ It should have been defined in your environment. See the <"getting started" shou
 
 The nxdk build-system allows you to generate a disc image for quick-testing and distribution.
 
-See <XISO article> [and maybe UDF article] [maybe move content here instead, to centralize the build-system?]
+* `GEN_XISO` sets the name of the xiso if given, otherwise the image building is skipped
+
+See the [XISO article](https://github.com/XboxDev/nxdk/wiki/Create-an-XISO)
 
 ## Enable linking of optional libraries
 
